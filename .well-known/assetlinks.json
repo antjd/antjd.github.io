@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.moa.ledger",
+      "sha256_cert_fingerprints": [
+        "9D:05:D6:D3:E3:5C:A4:AE:42:C8:AF:30:BD:0F:88:A2:F7:27:DA:7D:46:5E:3E:2D:92:A2:0E:FE:2F:88:11:86"
+      ]
+    }
+  }
+]
