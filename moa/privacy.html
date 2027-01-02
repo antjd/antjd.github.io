@@ -12,7 +12,7 @@
 <main class="doc">
 <a href="./">모아 가계부</a>
 <h1>개인정보처리방침</h1>
-<p class="date">시행일: 2027년 1월 1일 · <a href="#en">English</a></p>
+<p class="date">시행일: 2027년 1월 3일 · <a href="#en">English</a></p>
 <p>모아 가계부(이하 '앱')는 개인 개발자(GitHub: antjd)가 만드는 안드로이드 앱입니다. 앱에는 개발자가 운영하는 서버가 없으며, 개발자는 사용자의 계정 정보나 가계부 내용을 받거나 볼 수 없습니다. 다만 사용자가 개발자를 자신의 가계부에 초대하면 다른 초대받은 사람과 똑같이 볼 수 있습니다.</p>
 
 <h2>앱이 다루는 정보</h2>
@@ -21,6 +21,7 @@
 <li><b>구글 계정 정보:</b> 구글 계정을 연결하면 이름, 이메일 주소, 구글 드라이브의 사용자 식별값을 읽습니다.</li>
 <li><b>함께 쓰는 사람의 정보:</b> 가계부를 만든 사람이 입력한 초대 대상의 이메일 주소와, 가계부에 접근할 수 있는 사람의 이름, 이메일 주소, 권한을 읽습니다.</li>
 </ul>
+<p><b>카드 승인 알림(선택):</b> 사용자가 안드로이드 설정에서 알림 접근을 허용하면, 카카오톡에서 카드사나 은행 이름으로 온 승인 알림의 금액, 날짜와 시각, 가게 이름, 카드 이름을 읽어 가계부에 지출로 저장합니다. 안드로이드는 이 권한으로 모든 앱의 알림을 앱에 전달하지만, 앱은 다른 앱의 알림과 카드사나 은행이 아닌 대화방의 내용은 읽거나 저장하지 않습니다. 금액을 읽지 못한 카드 알림은 확인할 수 있도록 최근 10건을 휴대폰에만 둡니다. 안드로이드 설정이나 앱의 '더보기 &gt; 카드 알림'에서 언제든 끌 수 있습니다.</p>
 <p>구글 계정을 연결하지 않고도 앱을 쓸 수 있습니다. 이 경우 구글 사용자 데이터를 읽지 않습니다.</p>
 
 <h2>구글 드라이브 권한</h2>
@@ -68,6 +69,8 @@
 <li>Ledger files created by this app, or that you select in Google's file picker, through the <code>drive.file</code> scope only. The app cannot see your other Drive files.</li>
 <li>The names, email addresses and roles of people who can access your ledger.</li>
 </ul>
+<h2>Card payment notifications (optional)</h2>
+<p>If you grant notification access in Android settings, the app reads KakaoTalk notifications sent under a card company or bank name and saves the amount, date and time, store and card name to your ledger as an expense. Android delivers all notifications to the app under this permission, but the app does not read or store the content of other apps' notifications or other chats. Up to 10 recent card notifications whose amount could not be read are kept on the phone only. You can turn this off at any time in Android settings or in the app.</p>
 <h2>How we use, store and share it</h2>
 <ul>
 <li><b>Use:</b> to create and sync your ledger, including in the background, to invite or remove people at your request, and to show the connected account and members.</li>
